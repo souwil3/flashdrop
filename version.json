@@ -1,0 +1,7 @@
+{
+  "versionCode": 122,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/souwil3/flashdrop/releases/latest/download/FlashDrop.apk",
+  "windowsUrl": "https://github.com/souwil3/flashdrop/releases/latest/download/FlashDrop-Setup-1.2.2.exe",
+  "notes": "Atualização automática via GitHub, notificações de nova versão e fornecedor FlashDrop no Windows."
+}
